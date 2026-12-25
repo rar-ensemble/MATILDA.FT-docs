@@ -17,6 +17,12 @@ $$
 
 The purpose of this code base is to be able to simulate using either field-theoretic simulations (FTS), such as self-consistent field theory or compelx Langevin, and particle-based simulations (PS) of the same (or at least very similar) family of models. We suggest starting with the Overview section to become acquainted with the code, how to run it, and its features.
 
+Features not yet documented:
+- FTS: Hybrid particle/field theory
+- PS: linear molecules
+- PS: grafted molecules
+- All python/c++ utilities
+
 ```{tableofcontents}
 ```
 

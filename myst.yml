@@ -1,6 +1,10 @@
 # See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
+  exports:
+    - format: pdf
+      template: plain_latex_book
+      output: exports/MATILDA_FT_Documentation.pdf
   id: a1df1561-a1ed-4ec1-9d22-7fd7d23b39a6
   title: MATILDA.FT Documentation
   math:
